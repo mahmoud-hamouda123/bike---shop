@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XTRA Bike Shop</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- TOP BANNER -->
+    <div class="top-banner">🔥 عرض محدود — احصل على دراجتك الآن بسعر خاص ★ توصيل مجاني لجميع الطلبات</div>
+    <div id="content-wrapper">
+        <!-- NAVBAR -->
+        <nav class="navbar" id="navbar">
+            <a class="logo" onclick="showPage('home')" style="cursor:pointer">
+                <div class="logo-icon">X</div>
+                <span class="logo-text">XTRA <span>BIKES</span></span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a onclick="showPage('home')" id="nav-home">Home</a></li>
+                <li><a class="active-link" onclick="showPage('about')" id="nav-about">About</a></li>
+                <li><a onclick="showPage('services')" id="nav-services">Services</a></li>
+                <li><a onclick="showPage('blog')" id="nav-blog">Blog</a></li>
+                <li><a onclick="showPage('shop')" id="nav-shop">Shop</a></li>
+                <li><a onclick="showPage('faq')" id="nav-faq">FAQ</a></li>
+                <li><a onclick="showPage('contact')" id="nav-contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="nav-icon" onclick="showNotification('🔍 Search...')">🔍</div>
+                <div class="nav-icon" onclick="showNotification('❤️ Wishlist is empty')">❤️</div>
+                <div class="nav-icon" onclick="showNotification('🛒 Cart is empty')" style="position:relative">
+                    🛒
+                    <div class="cart-badge" id="cartBadge">0</div>
+                </div>
+                <button class="nav-btn" onclick="showPage('contact')">Help &amp; Service</button>
+            </div>
+            <div class="hamburger" id="hamburger" onclick="toggleMobile()">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>
+    </div>
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a onclick="showPage('home');closeMobile()">🏠 Home</a>
+        <a onclick="showPage('about');closeMobile()">ℹ️ About</a>
+        <a onclick="showPage('services');closeMobile()">⚙️ Services</a>
+        <a onclick="showPage('blog');closeMobile()">📰 Blog</a>
+        <a onclick="showPage('shop');closeMobile()">🛒 Shop</a>
+        <a onclick="showPage('faq');closeMobile()">❓ FAQ</a>
+        <a onclick="showPage('contact');closeMobile()">✉️ Contact</a>
+    </div>
+
+    <!-- =================== ABOUT PAGE =================== -->
+    <div class="page active" id="page-about">
+        <div class="page-hero">
+            <h1>ABOUT <span>US</span></h1>
+            <div class="breadcrumb">
+                <span onclick="showPage('home')" style="cursor:pointer">Home</span>
+                <span class="sep">→</span>
+                <span class="current">About</span>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="about-grid">
+                <div>
+                    <div class="section-tag">★ Our Story</div>
+                    <h2 class="section-title">IT'S NOT JUST A BIKE, IT'S A <span
+                            style="color:var(--orange)">REVOLUTION</span></h2>
+                    <p style="color:rgba(255,255,255,0.6);font-size:16px;line-height:1.9;margin-bottom:20px">At Velocity
+                        Cycles, we're more than just a bike shop — we're a community of cycling enthusiasts dedicated to
+                        providing high-quality bikes, expert services, and unmatched customer support.</p>
+                    <p style="color:rgba(255,255,255,0.6);font-size:16px;line-height:1.9;margin-bottom:36px">A bicycle
+                        rider
+                        is called a cyclist, or bicyclist. We believe that every ride should feel extraordinary —
+                        whether
+                        you're commuting, racing, or exploring new trails.</p>
+                    <div style="display:flex;gap:16px;flex-wrap:wrap">
+                        <button class="btn-primary" onclick="showPage('shop')">Shop Now</button>
+                        <button class="btn-outline" onclick="showPage('contact')">Contact Us</button>
+                    </div>
+                    <div class="about-features">
+                        <div class="feature-card reveal">
+                            <div class="feature-icon">🏆</div>
+                            <h4>Award Winning</h4>
+                            <p>Best bike shop award 5 years running</p>
+                        </div>
+                        <div class="feature-card reveal">
+                            <div class="feature-icon">🌍</div>
+                            <h4>Worldwide Shipping</h4>
+                            <p>Delivering to 50+ countries globally</p>
+                        </div>
+                        <div class="feature-card reveal">
+                            <div class="feature-icon">♻️</div>
+                            <h4>Eco Friendly</h4>
+                            <p>Sustainable materials and practices</p>
+                        </div>
+                        <div class="feature-card reveal">
+                            <div class="feature-icon">💪</div>
+                            <h4>Expert Team</h4>
+                            <p>15+ years of professional experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="about-img-wrap">
+                        <div class="about-img-placeholder"><img src="./imge/special-offer.png" alt=""></div>
+                        <div class="about-badge-float">
+                            <span class="num">15+</span>
+                            <span class="lbl">Years<br>Experience</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COUNTERS -->
+        <div class="counters-section">
+            <div class="counters-grid">
+                <div class="counter-item reveal">
+                    <span class="num" data-count="1200">0</span>
+                    <span class="lbl">Happy Customers</span>
+                </div>
+                <div class="counter-item reveal">
+                    <span class="num" data-count="120">0</span>
+                    <span class="lbl">Bike Models</span>
+                </div>
+                <div class="counter-item reveal">
+                    <span class="num" data-count="15">0</span>
+                    <span class="lbl">Years Experience</span>
+                </div>
+                <div class="counter-item reveal">
+                    <span class="num" data-count="50">0</span>
+                    <span class="lbl">Countries Served</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- TEAM -->
+        <section class="section">
+            <div style="text-align:center;margin-bottom:50px">
+                <div class="section-tag">★ Our Experts</div>
+                <h2 class="section-title">MEET THE <span style="color:var(--orange)">TEAM</span></h2>
+            </div>
+            <div class="team-grid">
+                <div class="team-card reveal">
+                    <div class="team-avatar">👨‍🔧</div>
+                    <div class="team-info">
+                        <h4>Mike Anderson</h4>
+                        <span>Head Mechanic</span>
+                    </div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-avatar">👩‍💼</div>
+                    <div class="team-info">
+                        <h4>Sarah Johnson</h4>
+                        <span>Sales Manager</span>
+                    </div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-avatar">👨‍🎨</div>
+                    <div class="team-info">
+                        <h4>Tom Richards</h4>
+                        <span>Custom Builder</span>
+                    </div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-avatar">👩‍🔬</div>
+                    <div class="team-info">
+                        <h4>Emma Davis</h4>
+                        <span>E-Bike Specialist</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <!-- FOOTER (shared) -->
+    <footer id="siteFooter">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">
+                    <div class="logo-icon">X</div>
+                    <span class="logo-text" style="font-size:20px">XTRA <span>BIKES</span></span>
+                </div>
+                <p>At XTRA Bicycle, we believe every ride should be extraordinary. Premium bikes, expert service, and a
+                    passionate community — all in one place.</p>
+                <div class="footer-social">
+                    <a class="social-icon" onclick="showNotification('📘 Facebook')">f</a>
+                    <a class="social-icon" onclick="showNotification('🐦 Twitter')">t</a>
+                    <a class="social-icon" onclick="showNotification('📸 Instagram')">in</a>
+                    <a class="social-icon" onclick="showNotification('▶️ YouTube')">▶</a>
+                </div>
+            </div>
+            <div>
+                <h5>Shortcuts</h5>
+                <ul class="footer-links">
+                    <li><a onclick="showPage('home')">Home</a></li>
+                    <li><a onclick="showPage('about')">About Us</a></li>
+                    <li><a onclick="showPage('services')">Services</a></li>
+                    <li><a onclick="showPage('shop')">Shop</a></li>
+                    <li><a onclick="showPage('blog')">Blog</a></li>
+                    <li><a onclick="showPage('faq')">FAQ</a></li>
+                    <li><a onclick="showPage('contact')">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5>Working Hours</h5>
+                <div class="hours-grid">
+                    <div class="hour-item"><span class="day">Monday - Friday</span><span class="time">8AM - 4PM</span>
+                    </div>
+                    <div class="hour-item"><span class="day">Saturday</span><span class="time">8AM - 1PM</span></div>
+                    <div class="hour-item"><span class="day">Sunday</span><span class="time"
+                            style="color:var(--light-gray)">Closed</span></div>
+                </div>
+                <div style="margin-top:24px">
+                    <h5>Support</h5>
+                    <p style="font-size:13px;margin:0;color:rgba(255,255,255,0.4);line-height:1.7">24/7 online support
+                        available.<br>help@xtrabicycle.com<br>+1 800 2345 6789</p>
+                </div>
+            </div>
+            <div>
+                <h5>Newsletter</h5>
+                <p style="font-size:14px;margin-bottom:16px">Get exclusive offers and bike news delivered to your inbox.
+                </p>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                    <input type="email" placeholder="Your email..."
+                        style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.1);border-radius:6px;padding:12px 16px;color:var(--white);font-family:var(--font-body);font-size:13px;outline:none;">
+                    <button class="btn-primary" style="font-size:11px"
+                        onclick="showNotification('✅ Subscribed!')">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© Copyright 2026 XTRA Bicycle. All Rights Reserved.</p>
+            <p>Made with ❤️ for Cyclists</p>
+        </div>
+    </footer>
+
+    <!-- NOTIFICATION -->
+    <div class="notification" id="notification">
+        <span class="nt-icon">🛒</span>
+        <span id="notifText">Added to cart!</span>
+    </div>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+    <script src="./main.js"></script>
+</body>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XTRA Bike Shop</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- TOP BANNER -->
+    <div class="top-banner">🔥 عرض محدود — احصل على دراجتك الآن بسعر خاص ★ توصيل مجاني لجميع الطلبات</div>
+    <div id="content-wrapper">
+        <!-- NAVBAR -->
+        <nav class="navbar" id="navbar">
+            <a class="logo" onclick="showPage('home')" style="cursor:pointer">
+                <div class="logo-icon">X</div>
+                <span class="logo-text">XTRA <span>BIKES</span></span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a onclick="showPage('home')" id="nav-home">Home</a></li>
+                <li><a onclick="showPage('about')" id="nav-about">About</a></li>
+                <li><a onclick="showPage('services')" id="nav-services">Services</a></li>
+                <li><a onclick="showPage('blog')" id="nav-blog">Blog</a></li>
+                <li><a onclick="showPage('shop')" id="nav-shop">Shop</a></li>
+                <li><a class="active-link" onclick="showPage('faq')" id="nav-faq">FAQ</a></li>
+                <li><a onclick="showPage('contact')" id="nav-contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="nav-icon" onclick="showNotification('🔍 Search...')">🔍</div>
+                <div class="nav-icon" onclick="showNotification('❤️ Wishlist is empty')">❤️</div>
+                <div class="nav-icon" onclick="showNotification('🛒 Cart is empty')" style="position:relative">
+                    🛒
+                    <div class="cart-badge" id="cartBadge">0</div>
+                </div>
+                <button class="nav-btn" onclick="showPage('contact')">Help &amp; Service</button>
+            </div>
+            <div class="hamburger" id="hamburger" onclick="toggleMobile()">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>
+    </div>
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a onclick="showPage('home');closeMobile()">🏠 Home</a>
+        <a onclick="showPage('about');closeMobile()">ℹ️ About</a>
+        <a onclick="showPage('services');closeMobile()">⚙️ Services</a>
+        <a onclick="showPage('blog');closeMobile()">📰 Blog</a>
+        <a onclick="showPage('shop');closeMobile()">🛒 Shop</a>
+        <a onclick="showPage('faq');closeMobile()">❓ FAQ</a>
+        <a onclick="showPage('contact');closeMobile()">✉️ Contact</a>
+    </div>
+    <!-- =================== FAQ PAGE =================== -->
+    <div class="page active" id="page-faq">
+        <div class="page-hero">
+            <h1>FAQ <span>CENTER</span></h1>
+            <div class="breadcrumb">
+                <span onclick="showPage('home')" style="cursor:pointer">Home</span>
+                <span class="sep">→</span>
+                <span class="current">FAQ</span>
+            </div>
+        </div>
+
+        <section class="section">
+            <div style="text-align:center;margin-bottom:20px">
+                <div class="section-tag">★ Got Questions?</div>
+                <h2 class="section-title">FREQUENTLY ASKED <span style="color:var(--orange)">QUESTIONS</span></h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        What is your return policy?
+                        <div class="faq-icon">+</div>
+                    </div>
+                    <div class="faq-answer">We offer a 30-day return policy on all bikes and accessories. Items must be
+                        in original condition with proof of purchase. Electric bikes have a 15-day return window due to
+                        battery regulations.</div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        Do you offer financing options?
+                        <div class="faq-icon">+</div>
+                    </div>
+                    <div class="faq-answer">Yes! We partner with multiple financing providers to offer 0% APR for 12
+                        months on purchases over $500. You can apply directly at checkout with an instant decision.
+                    </div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        How long does shipping take?
+                        <div class="faq-icon">+</div>
+                    </div>
+                    <div class="faq-answer">Standard shipping takes 3-7 business days within the US. Express shipping
+                        (1-2 days) is available for an additional fee. International orders typically take 10-21 days
+                        depending on destination.</div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        Do you offer bike assembly services?
+                        <div class="faq-icon">+</div>
+                    </div>
+                    <div class="faq-answer">All bikes are assembled by our certified mechanics before shipping. We
+                        include detailed assembly instructions, and most bikes require only minor adjustments like
+                        handlebar and seat height.</div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        What warranty comes with my bike?
+                        <div class="faq-icon">+</div>
+                    </div>
+                    <div class="faq-answer">All XTRA bikes come with a 2-year frame warranty and 1-year component
+                        warranty. Electric bikes include an additional 2-year battery warranty. Extended warranty plans
+                        are available for purchase.</div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        Can I test ride before buying?
+                        <div class="faq-icon">+</div>
+                    </div>
+                    <div class="faq-answer">Absolutely! We offer free test rides in-store for all bike models. Simply
+                        visit our showroom and our team will set up the perfect test ride for you. No appointment
+                        needed.</div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        Do you carry accessories and spare parts?
+                        <div class="faq-icon">+</div>
+                    </div>
+                    <div class="faq-answer">Yes, we stock thousands of accessories, spare parts, and upgrade components.
+                        From helmets and lights to derailleurs and bottom brackets — we've got everything you need.
+                    </div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        How do I schedule a service appointment?
+                        <div class="faq-icon">+</div>
+                    </div>
+                    <div class="faq-answer">You can book a service appointment through our Contact page, by calling us
+                        at +1 800 2345 6789, or simply walking into our store. Most repairs are completed within 24-48
+                        hours.</div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <!-- FOOTER (shared) -->
+    <footer id="siteFooter">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">
+                    <div class="logo-icon">X</div>
+                    <span class="logo-text" style="font-size:20px">XTRA <span>BIKES</span></span>
+                </div>
+                <p>At XTRA Bicycle, we believe every ride should be extraordinary. Premium bikes, expert service, and a
+                    passionate community — all in one place.</p>
+                <div class="footer-social">
+                    <a class="social-icon" onclick="showNotification('📘 Facebook')">f</a>
+                    <a class="social-icon" onclick="showNotification('🐦 Twitter')">t</a>
+                    <a class="social-icon" onclick="showNotification('📸 Instagram')">in</a>
+                    <a class="social-icon" onclick="showNotification('▶️ YouTube')">▶</a>
+                </div>
+            </div>
+            <div>
+                <h5>Shortcuts</h5>
+                <ul class="footer-links">
+                    <li><a onclick="showPage('home')">Home</a></li>
+                    <li><a onclick="showPage('about')">About Us</a></li>
+                    <li><a onclick="showPage('services')">Services</a></li>
+                    <li><a onclick="showPage('shop')">Shop</a></li>
+                    <li><a onclick="showPage('blog')">Blog</a></li>
+                    <li><a onclick="showPage('faq')">FAQ</a></li>
+                    <li><a onclick="showPage('contact')">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5>Working Hours</h5>
+                <div class="hours-grid">
+                    <div class="hour-item"><span class="day">Monday - Friday</span><span class="time">8AM - 4PM</span>
+                    </div>
+                    <div class="hour-item"><span class="day">Saturday</span><span class="time">8AM - 1PM</span></div>
+                    <div class="hour-item"><span class="day">Sunday</span><span class="time"
+                            style="color:var(--light-gray)">Closed</span></div>
+                </div>
+                <div style="margin-top:24px">
+                    <h5>Support</h5>
+                    <p style="font-size:13px;margin:0;color:rgba(255,255,255,0.4);line-height:1.7">24/7 online support
+                        available.<br>help@xtrabicycle.com<br>+1 800 2345 6789</p>
+                </div>
+            </div>
+            <div>
+                <h5>Newsletter</h5>
+                <p style="font-size:14px;margin-bottom:16px">Get exclusive offers and bike news delivered to your inbox.
+                </p>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                    <input type="email" placeholder="Your email..."
+                        style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.1);border-radius:6px;padding:12px 16px;color:var(--white);font-family:var(--font-body);font-size:13px;outline:none;">
+                    <button class="btn-primary" style="font-size:11px"
+                        onclick="showNotification('✅ Subscribed!')">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© Copyright 2026 XTRA Bicycle. All Rights Reserved.</p>
+            <p>Made with ❤️ for Cyclists</p>
+        </div>
+    </footer>
+
+    <!-- NOTIFICATION -->
+    <div class="notification" id="notification">
+        <span class="nt-icon">🛒</span>
+        <span id="notifText">Added to cart!</span>
+    </div>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+    <script src="./main.js"></script>
+</body>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XTRA Bike Shop</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- TOP BANNER -->
+    <div class="top-banner">🔥 عرض محدود — احصل على دراجتك الآن بسعر خاص ★ توصيل مجاني لجميع الطلبات</div>
+    <div id="content-wrapper">
+        <!-- NAVBAR -->
+        <nav class="navbar" id="navbar">
+            <a class="logo" onclick="showPage('home')" style="cursor:pointer">
+                <div class="logo-icon">X</div>
+                <span class="logo-text">XTRA <span>BIKES</span></span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a onclick="showPage('home')" id="nav-home">Home</a></li>
+                <li><a onclick="showPage('about')" id="nav-about">About</a></li>
+                <li><a onclick="showPage('services')" id="nav-services">Services</a></li>
+                <li><a class="active-link" onclick="showPage('blog')" id="nav-blog">Blog</a></li>
+                <li><a onclick="showPage('shop')" id="nav-shop">Shop</a></li>
+                <li><a onclick="showPage('faq')" id="nav-faq">FAQ</a></li>
+                <li><a onclick="showPage('contact')" id="nav-contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="nav-icon" onclick="showNotification('🔍 Search...')">🔍</div>
+                <div class="nav-icon" onclick="showNotification('❤️ Wishlist is empty')">❤️</div>
+                <div class="nav-icon" onclick="showNotification('🛒 Cart is empty')" style="position:relative">
+                    🛒
+                    <div class="cart-badge" id="cartBadge">0</div>
+                </div>
+                <button class="nav-btn" onclick="showPage('contact')">Help &amp; Service</button>
+            </div>
+            <div class="hamburger" id="hamburger" onclick="toggleMobile()">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>
+    </div>
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a onclick="showPage('home');closeMobile()">🏠 Home</a>
+        <a onclick="showPage('about');closeMobile()">ℹ️ About</a>
+        <a onclick="showPage('services');closeMobile()">⚙️ Services</a>
+        <a onclick="showPage('blog');closeMobile()">📰 Blog</a>
+        <a onclick="showPage('shop');closeMobile()">🛒 Shop</a>
+        <a onclick="showPage('faq');closeMobile()">❓ FAQ</a>
+        <a onclick="showPage('contact');closeMobile()">✉️ Contact</a>
+    </div>
+    <!-- =================== BLOG PAGE =================== -->
+    <div class="page active" id="page-blog">
+        <div class="page-hero">
+            <h1>LATEST <span>BLOG</span></h1>
+            <div class="breadcrumb">
+                <span onclick="showPage('home')" style="cursor:pointer">Home</span>
+                <span class="sep">→</span>
+                <span class="current">Blog</span>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="section-tag">★ News & Tips</div>
+            <h2 class="section-title">CYCLING <span style="color:var(--orange)">INSIGHTS</span></h2>
+            <div class="blog-grid">
+                <div class="blog-card reveal">
+                    <div class="blog-img blog-img-1">
+                        🚴‍♂️
+                        <div class="blog-cat">Tips</div>
+                    </div>
+                    <div class="blog-info">
+                        <div class="blog-date">10 June 2024</div>
+                        <h3>Top 7 Must-Have Accessories for Every Cyclist</h3>
+                        <p>Discover the essential accessories that will transform your riding experience and keep you
+                            safe on the road.</p>
+                        <div class="blog-read">Read More <span>→</span></div>
+                    </div>
+                </div>
+                <div class="blog-card reveal">
+                    <div class="blog-img blog-img-2">
+                        🏔️
+                        <div class="blog-cat">Guides</div>
+                    </div>
+                    <div class="blog-info">
+                        <div class="blog-date">10 June 2024</div>
+                        <h3>How to Choose the Perfect Bike for Your Lifestyle</h3>
+                        <p>A comprehensive guide to selecting the right bicycle based on your commuting needs, terrain,
+                            and budget.</p>
+                        <div class="blog-read">Read More <span>→</span></div>
+                    </div>
+                </div>
+                <div class="blog-card reveal">
+                    <div class="blog-img blog-img-3">
+                        ⚡
+                        <div class="blog-cat">Electric</div>
+                    </div>
+                    <div class="blog-info">
+                        <div class="blog-date">5 May 2024</div>
+                        <h3>Electric Bikes in 2025: The Complete Buyer's Guide</h3>
+                        <p>Everything you need to know about e-bikes — range, motors, batteries, and which models are
+                            worth it.</p>
+                        <div class="blog-read">Read More <span>→</span></div>
+                    </div>
+                </div>
+                <div class="blog-card reveal">
+                    <div class="blog-img blog-img-4">
+                        🔧
+                        <div class="blog-cat">Maintenance</div>
+                    </div>
+                    <div class="blog-info">
+                        <div class="blog-date">1 April 2024</div>
+                        <h3>5 Bike Maintenance Tips Every Rider Should Know</h3>
+                        <p>Keep your bike running smooth with these professional maintenance tips that save you time and
+                            money.</p>
+                        <div class="blog-read">Read More <span>→</span></div>
+                    </div>
+                </div>
+                <div class="blog-card reveal">
+                    <div class="blog-img blog-img-1">
+                        🌍
+                        <div class="blog-cat">Lifestyle</div>
+                    </div>
+                    <div class="blog-info">
+                        <div class="blog-date">15 March 2024</div>
+                        <h3>Why Cycling is the Future of Urban Transport</h3>
+                        <p>Exploring how bikes are reshaping city mobility and why more people are choosing pedal power
+                            daily.</p>
+                        <div class="blog-read">Read More <span>→</span></div>
+                    </div>
+                </div>
+                <div class="blog-card reveal">
+                    <div class="blog-img blog-img-2">
+                        🏁
+                        <div class="blog-cat">Racing</div>
+                    </div>
+                    <div class="blog-info">
+                        <div class="blog-date">8 Feb 2024</div>
+                        <h3>From Beginner to Racer: A 12-Week Training Plan</h3>
+                        <p>Step-by-step training program designed by pro cyclists to get you race-ready in just 3
+                            months.</p>
+                        <div class="blog-read">Read More <span>→</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <!-- FOOTER (shared) -->
+    <footer id="siteFooter">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">
+                    <div class="logo-icon">X</div>
+                    <span class="logo-text" style="font-size:20px">XTRA <span>BIKES</span></span>
+                </div>
+                <p>At XTRA Bicycle, we believe every ride should be extraordinary. Premium bikes, expert service, and a
+                    passionate community — all in one place.</p>
+                <div class="footer-social">
+                    <a class="social-icon" onclick="showNotification('📘 Facebook')">f</a>
+                    <a class="social-icon" onclick="showNotification('🐦 Twitter')">t</a>
+                    <a class="social-icon" onclick="showNotification('📸 Instagram')">in</a>
+                    <a class="social-icon" onclick="showNotification('▶️ YouTube')">▶</a>
+                </div>
+            </div>
+            <div>
+                <h5>Shortcuts</h5>
+                <ul class="footer-links">
+                    <li><a onclick="showPage('home')">Home</a></li>
+                    <li><a onclick="showPage('about')">About Us</a></li>
+                    <li><a onclick="showPage('services')">Services</a></li>
+                    <li><a onclick="showPage('shop')">Shop</a></li>
+                    <li><a onclick="showPage('blog')">Blog</a></li>
+                    <li><a onclick="showPage('faq')">FAQ</a></li>
+                    <li><a onclick="showPage('contact')">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5>Working Hours</h5>
+                <div class="hours-grid">
+                    <div class="hour-item"><span class="day">Monday - Friday</span><span class="time">8AM - 4PM</span>
+                    </div>
+                    <div class="hour-item"><span class="day">Saturday</span><span class="time">8AM - 1PM</span></div>
+                    <div class="hour-item"><span class="day">Sunday</span><span class="time"
+                            style="color:var(--light-gray)">Closed</span></div>
+                </div>
+                <div style="margin-top:24px">
+                    <h5>Support</h5>
+                    <p style="font-size:13px;margin:0;color:rgba(255,255,255,0.4);line-height:1.7">24/7 online support
+                        available.<br>help@xtrabicycle.com<br>+1 800 2345 6789</p>
+                </div>
+            </div>
+            <div>
+                <h5>Newsletter</h5>
+                <p style="font-size:14px;margin-bottom:16px">Get exclusive offers and bike news delivered to your inbox.
+                </p>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                    <input type="email" placeholder="Your email..."
+                        style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.1);border-radius:6px;padding:12px 16px;color:var(--white);font-family:var(--font-body);font-size:13px;outline:none;">
+                    <button class="btn-primary" style="font-size:11px"
+                        onclick="showNotification('✅ Subscribed!')">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© Copyright 2026 XTRA Bicycle. All Rights Reserved.</p>
+            <p>Made with ❤️ for Cyclists</p>
+        </div>
+    </footer>
+
+    <!-- NOTIFICATION -->
+    <div class="notification" id="notification">
+        <span class="nt-icon">🛒</span>
+        <span id="notifText">Added to cart!</span>
+    </div>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+    <script src="./main.js"></script>
+</body>
